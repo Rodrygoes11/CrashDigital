@@ -1,0 +1,409 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CrashDigital | Premium Web Agency</title>
+    <meta name="description" content="CrashDigital builds beautiful, AI-powered websites for small and medium businesses with fast delivery and stunning design.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Navbar -->
+    <nav class="navbar" id="navbar">
+        <div class="container nav-container">
+            <a href="#" class="logo">Crash<span>Digital</span></a>
+            <div class="nav-links" id="nav-links">
+                <a href="#about" class="nav-link">About</a>
+                <a href="#services" class="nav-link">Services</a>
+                <a href="#portfolio" class="nav-link">Work</a>
+                <a href="#why-us" class="nav-link">Why Us</a>
+                <a href="#testimonials" class="nav-link">Reviews</a>
+            </div>
+            <div class="nav-cta">
+                <a href="#contact" class="btn btn-outline btn-sm">Get a Quote</a>
+                <button class="menu-toggle" id="mobile-menu-btn" aria-label="Toggle Menu">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <main>
+        <!-- 1. HERO SECTION -->
+        <section id="hero" class="hero">
+            <canvas id="particle-canvas"></canvas>
+            <div class="hero-bg-glow"></div>
+            <div class="container hero-container">
+                <div class="hero-content reveal-up">
+                    <div class="trust-badge">
+                        <span class="pulse-dot"></span>
+                        Trusted by businesses worldwide
+                    </div>
+                    <h1 class="hero-title">CrashDigital</h1>
+                    <h2 class="hero-tagline">We Build Websites That <br/><span class="text-gradient">Mean Business</span></h2>
+                    <p class="hero-subtext">Fast delivery. Stunning design. Powered by AI.</p>
+                    <div class="hero-buttons">
+                        <a href="#portfolio" class="btn btn-primary btn-glow">View Our Work</a>
+                        <a href="#contact" class="btn btn-secondary">Get a Free Quote</a>
+                    </div>
+                </div>
+            </div>
+            <div class="scroll-indicator">
+                <a href="#about" aria-label="Scroll down">
+                    <div class="mouse">
+                        <div class="wheel"></div>
+                    </div>
+                </a>
+            </div>
+        </section>
+
+        <!-- 2. ABOUT SECTION -->
+        <section id="about" class="about section-padding">
+            <div class="container">
+                <div class="section-header reveal-up">
+                    <h2 class="section-title">Who We Are</h2>
+                    <div class="title-line"></div>
+                </div>
+                <div class="about-grid">
+                    <div class="about-text-container reveal-up delay-1">
+                        <p class="about-text">
+                            <strong>CrashDigital</strong> is a modern web agency dedicated to helping small and medium businesses establish a powerful online presence. We combine cutting-edge AI tools with creative expertise to deliver stunning websites faster and more affordably than traditional agencies.
+                        </p>
+                    </div>
+                    <div class="stats-container">
+                        <div class="stat-card reveal-up delay-2">
+                            <h3 class="stat-value">50+</h3>
+                            <p class="stat-label">Projects Delivered</p>
+                            <div class="stat-glow"></div>
+                        </div>
+                        <div class="stat-card reveal-up delay-3">
+                            <h3 class="stat-value">3 Day</h3>
+                            <p class="stat-label">Average Delivery</p>
+                            <div class="stat-glow"></div>
+                        </div>
+                        <div class="stat-card reveal-up delay-4">
+                            <h3 class="stat-value">100%</h3>
+                            <p class="stat-label">Client Satisfaction</p>
+                            <div class="stat-glow"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 3. SERVICES SECTION -->
+        <section id="services" class="services section-padding bg-darker relative">
+            <div class="glow-bg-left"></div>
+            <div class="container relative z-10">
+                <div class="section-header reveal-up">
+                    <h2 class="section-title">What We Do</h2>
+                    <div class="title-line"></div>
+                </div>
+                <div class="services-grid">
+                    <div class="service-card reveal-up">
+                        <div class="service-icon">🌐</div>
+                        <h3>Business Websites</h3>
+                        <p>Professional sites that represent your brand perfectly and drive real growth.</p>
+                        <div class="card-border"></div>
+                    </div>
+                    <div class="service-card reveal-up delay-1">
+                        <div class="service-icon">🛒</div>
+                        <h3>E-commerce Stores</h3>
+                        <p>Sell online with beautiful, conversion-focused stores optimized for sales.</p>
+                        <div class="card-border"></div>
+                    </div>
+                    <div class="service-card reveal-up delay-2">
+                        <div class="service-icon">📱</div>
+                        <h3>Mobile Responsive</h3>
+                        <p>Perfect on every screen, every device. Delivering flawless mobile experiences.</p>
+                        <div class="card-border"></div>
+                    </div>
+                    <div class="service-card reveal-up">
+                        <div class="service-icon">⚡</div>
+                        <h3>Landing Pages</h3>
+                        <p>High-converting pages that turn casual visitors into loyal customers.</p>
+                        <div class="card-border"></div>
+                    </div>
+                    <div class="service-card reveal-up delay-1">
+                        <div class="service-icon">🔧</div>
+                        <h3>Website Maintenance</h3>
+                        <p>Ongoing support to keep your site running perfectly securely and fast.</p>
+                        <div class="card-border"></div>
+                    </div>
+                    <div class="service-card reveal-up delay-2">
+                        <div class="service-icon">🎨</div>
+                        <h3>Brand Identity</h3>
+                        <p>Logo and visual identity design to make your business unforgettable.</p>
+                        <div class="card-border"></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 4. PORTFOLIO SECTION -->
+        <section id="portfolio" class="portfolio section-padding">
+            <div class="container">
+                <div class="section-header reveal-up">
+                    <h2 class="section-title">Our Work</h2>
+                    <p class="section-subtitle">Every project delivered with precision and pride</p>
+                    <div class="title-line"></div>
+                </div>
+                <div class="portfolio-grid">
+                    <div class="portfolio-card reveal-up">
+                        <div class="portfolio-img-wrapper">
+                            <div class="portfolio-img placeholder content-bakery">
+                                <span>Sweet Home Bakery</span>
+                            </div>
+                            <div class="portfolio-overlay">
+                                <a href="#" class="btn btn-outline btn-sm">View Live Site</a>
+                            </div>
+                        </div>
+                        <div class="portfolio-content">
+                            <h3>Sweet Home Bakery</h3>
+                            <p>Local bakery website with full menu, gallery and contact</p>
+                        </div>
+                    </div>
+                    <div class="portfolio-card reveal-up delay-1">
+                        <div class="portfolio-img-wrapper">
+                            <div class="portfolio-img placeholder content-soon">
+                                <span>Project Coming Soon</span>
+                            </div>
+                            <div class="portfolio-overlay">
+                                <a href="#" class="btn btn-outline btn-sm">View Live Site</a>
+                            </div>
+                        </div>
+                        <div class="portfolio-content">
+                            <h3>Project Coming Soon</h3>
+                            <p>Stunning digital experience currently in development</p>
+                        </div>
+                    </div>
+                    <div class="portfolio-card reveal-up delay-2">
+                        <div class="portfolio-img-wrapper">
+                            <div class="portfolio-img placeholder content-soon">
+                                <span>Project Coming Soon</span>
+                            </div>
+                            <div class="portfolio-overlay">
+                                <a href="#" class="btn btn-outline btn-sm">View Live Site</a>
+                            </div>
+                        </div>
+                        <div class="portfolio-content">
+                            <h3>Project Coming Soon</h3>
+                            <p>Next-generation web application launching soon</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 5. WHY CHOOSE US SECTION -->
+        <section id="why-us" class="why-us section-padding bg-darker relative">
+            <div class="glow-bg-right top-glow"></div>
+            <div class="container relative z-10">
+                <div class="section-header reveal-up">
+                    <h2 class="section-title">Why Businesses Choose CrashDigital</h2>
+                    <div class="title-line"></div>
+                </div>
+                <div class="features-grid">
+                    <div class="feature-card reveal-up">
+                        <div class="feature-icon-wrapper">
+                            <div class="icon">⚡</div>
+                            <div class="icon-glow"></div>
+                        </div>
+                        <h3>Lightning Fast Delivery</h3>
+                        <p>Websites delivered in 2-3 days, not weeks. Time is money, and we save you both.</p>
+                    </div>
+                    <div class="feature-card reveal-up delay-1">
+                        <div class="feature-icon-wrapper">
+                            <div class="icon">💎</div>
+                            <div class="icon-glow"></div>
+                        </div>
+                        <h3>Agency Quality</h3>
+                        <p>Looks like it cost 10x more than you paid. Premium aesthetics out of the box.</p>
+                    </div>
+                    <div class="feature-card reveal-up delay-2">
+                        <div class="feature-icon-wrapper">
+                            <div class="icon">🤝</div>
+                            <div class="icon-glow"></div>
+                        </div>
+                        <h3>Dedicated Support</h3>
+                        <p>Direct communication throughout every project. We're your digital partners.</p>
+                    </div>
+                    <div class="feature-card reveal-up delay-3">
+                        <div class="feature-icon-wrapper">
+                            <div class="icon">💰</div>
+                            <div class="icon-glow"></div>
+                        </div>
+                        <h3>Affordable Pricing</h3>
+                        <p>Premium results without the premium agency price tag. High ROI guaranteed.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 6. TESTIMONIALS SECTION -->
+        <section id="testimonials" class="testimonials section-padding">
+            <div class="container">
+                <div class="section-header reveal-up">
+                    <h2 class="section-title">What Our Clients Say</h2>
+                    <div class="title-line"></div>
+                </div>
+                <div class="testimonials-grid">
+                    <div class="testimonial-card reveal-up">
+                        <div class="quote-icon">"</div>
+                        <div class="stars">★★★★★</div>
+                        <p class="quote-text">"CrashDigital completely transformed our online presence. Our table bookings doubled within the first month. The process was incredibly fast and professional!"</p>
+                        <div class="client-info">
+                            <div class="client-avatar bg-gradient-1">M</div>
+                            <div class="client-details">
+                                <h4>Marcus Thorne</h4>
+                                <p>Owner, The Rustic Spoon</p>
+                            </div>
+                        </div>
+                        <div class="card-border"></div>
+                    </div>
+                    <div class="testimonial-card reveal-up delay-1">
+                        <div class="quote-icon">"</div>
+                        <div class="stars">★★★★★</div>
+                        <p class="quote-text">"I was amazed by how quickly they understood my vision. The website looks incredibly premium, much better than what competitors paid thousands for."</p>
+                        <div class="client-info">
+                            <div class="client-avatar bg-gradient-2">S</div>
+                            <div class="client-details">
+                                <h4>Sarah Jenkins</h4>
+                                <p>Founder, Glow & Grace Salon</p>
+                            </div>
+                        </div>
+                        <div class="card-border"></div>
+                    </div>
+                    <div class="testimonial-card reveal-up delay-2">
+                        <div class="quote-icon">"</div>
+                        <div class="stars">★★★★★</div>
+                        <p class="quote-text">"As a consultant, my website is my digital business card. CrashDigital delivered a sleek, professional site that instantly builds trust with my corporate clients."</p>
+                        <div class="client-info">
+                            <div class="client-avatar bg-gradient-3">D</div>
+                            <div class="client-details">
+                                <h4>David Chen</h4>
+                                <p>Principal Consultant, Elevate Strategy</p>
+                            </div>
+                        </div>
+                        <div class="card-border"></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 7. CONTACT SECTION -->
+        <section id="contact" class="contact section-padding bg-darker relative">
+            <div class="glow-bg-center"></div>
+            <div class="container relative z-10">
+                <div class="contact-grid">
+                    <div class="contact-text reveal-up">
+                        <h2 class="section-title text-left">Let's Build Something Great</h2>
+                        <div class="title-line line-left"></div>
+                        <p class="contact-subtitle">Ready to take your business online? Get in touch for a free consultation.</p>
+                        
+                        <div class="contact-info-list">
+                            <div class="contact-item">
+                                <div class="c-icon">📧</div>
+                                <div class="c-details">
+                                    <h4>Email Us</h4>
+                                    <a href="mailto:hello@crashdigital.com">hello@crashdigital.com</a>
+                                </div>
+                            </div>
+                            <div class="contact-item">
+                                <div class="c-icon">💬</div>
+                                <div class="c-details">
+                                    <h4>Lightning Fast</h4>
+                                    <p>We reply within 24 hours</p>
+                                </div>
+                            </div>
+                            <div class="contact-item">
+                                <div class="c-icon">🌍</div>
+                                <div class="c-details">
+                                    <h4>Global Scale</h4>
+                                    <p>Serving clients worldwide</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-form-wrapper reveal-up delay-1">
+                        <div class="form-glass">
+                            <form id="contactForm" class="contact-form">
+                                <div class="form-group">
+                                    <label for="name">Full Name</label>
+                                    <input type="text" id="name" placeholder="John Doe" required>
+                                </div>
+                                <div class="form-group">
+                                    <label for="email">Email Address</label>
+                                    <input type="email" id="email" placeholder="john@company.com" required>
+                                </div>
+                                <div class="form-group">
+                                    <label for="business">Business Name</label>
+                                    <input type="text" id="business" placeholder="Your Company Ltd." required>
+                                </div>
+                                <div class="form-group">
+                                    <label for="budget">Budget Range</label>
+                                    <div class="select-wrapper">
+                                        <select id="budget" required>
+                                            <option value="" disabled selected>Select budget...</option>
+                                            <option value="under500">Under $500</option>
+                                            <option value="500-1000">$500 - $1000</option>
+                                            <option value="1000-2000">$1000 - $2000</option>
+                                            <option value="2000+">$2000+</option>
+                                        </select>
+                                    </div>
+                                </div>
+                                <div class="form-group full-width">
+                                    <label for="project">Project Description</label>
+                                    <textarea id="project" rows="4" placeholder="Tell us about your project goals..." required></textarea>
+                                </div>
+                                <div class="form-group full-width">
+                                    <button type="submit" class="btn btn-primary btn-glow submit-btn">
+                                        <span>Send Message</span>
+                                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="22" y1="2" x2="11" y2="13"></line><polygon points="22 2 15 22 11 13 2 9 22 2"></polygon></svg>
+                                    </button>
+                                </div>
+                                <div class="form-success" id="form-success" style="display: none;">
+                                    <p>Thanks! We'll be in touch soon.</p>
+                                </div>
+                            </form>
+                            <div class="card-border"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- 8. FOOTER -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <a href="#" class="logo">Crash<span>Digital</span></a>
+                    <p class="tagline">Building the web, one business at a time.</p>
+                </div>
+                <div class="footer-links">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#about">About</a></li>
+                        <li><a href="#services">Services</a></li>
+                        <li><a href="#portfolio">Our Work</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 CrashDigital. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
